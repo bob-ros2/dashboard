@@ -1,0 +1,10 @@
+id: "org.bob.system-status"
+name: "System Status"
+version: "1.0.0"
+entry: "dist/index.js"
+backendEntry: "dist/backend.js"
+defaultSize:
+  width: 350
+  height: 280
+configSchema:
+  refreshInterval: { type: "number", default: 2000 }

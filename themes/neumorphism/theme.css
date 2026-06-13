@@ -1,0 +1,6 @@
+.panel {
+  transition: box-shadow 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+.panel.focused {
+  box-shadow: inset 4px 4px 8px #c6c4bd, inset -4px -4px 8px #ffffff;
+}

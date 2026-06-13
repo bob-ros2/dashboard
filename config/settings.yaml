@@ -1,0 +1,16 @@
+theme:
+  active: technolism
+  overrides: {}
+windowManager:
+  snapToGrid: false
+  gridSize: 9
+  canvasZoomSpeed: 0.1
+shortcuts:
+  panel-fullscreen: alt+f
+  panel-close: alt+w
+  panel-focus-next: tab
+  panel-focus-prev: shift+tab
+  canvas-zoom-in: ctrl+equal
+  canvas-zoom-out: ctrl+minus
+  canvas-zoom-reset: ctrl+0
+  workspace-save: ctrl+s

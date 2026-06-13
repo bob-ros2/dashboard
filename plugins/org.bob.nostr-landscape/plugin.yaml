@@ -1,0 +1,10 @@
+id: "org.bob.nostr-landscape"
+name: "Nostr Landscape"
+version: "1.0.0"
+entry: "dist/index.js"
+backendEntry: "dist/backend.js"
+defaultSize:
+  width: 850
+  height: 550
+configSchema:
+  configPath: { type: "string", default: "config/relay_index.yaml" }

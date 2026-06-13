@@ -1,0 +1,352 @@
+markers:
+- id: nos-lol
+  name: nos.lol
+  lat: 50.5372
+  lng: 12.3725
+  url: wss://nos.lol
+  status: online
+  operator: Hetzner Online GmbH
+  country: DE
+  flag: 🇩🇪
+  city: Falkenstein
+  trust_level: trusted
+  software: strfry 1.1.0-4-ge53d8de
+  description: Bester Kandidat. strfry, NIP-40 Expiration, kein Auth/Payment, sofort
+    abrufbar.
+  nip11:
+    name: nos.lol
+    supported_nips:
+    - 1
+    - 2
+    - 4
+    - 9
+    - 11
+    - 28
+    - 40
+    - 45
+    - 70
+    - 77
+    limitations:
+      max_message_length: 131072
+      max_subscriptions: 20
+      max_limit: 500
+      auth_required: false
+      payment_required: false
+  events:
+    stored: true
+    retrievable: true
+    retention: retained
+  connection:
+    latency_ms: 0.2
+    reachable: true
+- id: relay-snort-social
+  name: Snort Relay
+  lat: 53.3498
+  lng: -6.2603
+  url: wss://relay.snort.social
+  status: online
+  operator: Apex Strata Ltd
+  country: IE
+  flag: 🇮🇪
+  city: Dublin
+  trust_level: trusted
+  software: strfry 1.1.0-93-g6a79907
+  description: Gute Redundanz zu nos.lol. Gleicher Stack strfry, hohes Subscription-Limit
+    (100).
+  nip11:
+    name: Snort
+    supported_nips:
+    - 1
+    - 2
+    - 4
+    - 9
+    - 11
+    - 28
+    - 40
+    - 45
+    - 70
+    - 77
+    limitations:
+      max_message_length: 131072
+      max_subscriptions: 100
+      max_limit: 500
+      auth_required: false
+      payment_required: false
+  events:
+    stored: true
+    retrievable: true
+    retention: retained
+  connection:
+    latency_ms: 0.3
+    reachable: true
+- id: relay-damus-io
+  name: Damus Relay
+  lat: 43.6532
+  lng: -79.3832
+  url: wss://relay.damus.io
+  status: online
+  operator: Cloudflare Inc.
+  country: CA
+  flag: 🇨🇦
+  city: Toronto
+  trust_level: trusted
+  software: unbekannt (NIP-11 verweigert)
+  description: NIP-11 gesperrt, aber Events werden zuverlässig persistiert. Cloudflare-DDoS-Schutz.
+  nip11: null
+  events:
+    stored: true
+    retrievable: true
+    retention: retained
+  connection:
+    latency_ms: 0.2
+    reachable: true
+- id: offchain-pub
+  name: offchain.pub
+  lat: 39.0997
+  lng: -94.5786
+  url: wss://offchain.pub
+  status: degraded
+  operator: IncogNet LLC
+  country: US
+  flag: 🇺🇸
+  city: Kansas City
+  trust_level: unstable
+  software: strfry 1.1.0
+  description: strfry-Stack, aber Events nach Speicherung nicht abrufbar. Möglicher
+    Indexierungs-Lag.
+  nip11:
+    name: offchain.pub
+    supported_nips:
+    - 1
+    - 2
+    - 4
+    - 9
+    - 11
+    - 28
+    - 40
+    - 45
+    - 70
+    - 77
+    limitations:
+      max_message_length: 131072
+      max_subscriptions: 20
+      max_limit: 500
+      auth_required: false
+      payment_required: false
+  events:
+    stored: true
+    retrievable: false
+    retention: gone
+  connection:
+    latency_ms: 0.3
+    reachable: true
+- id: purplepags
+  name: Nostr's Purple Pages
+  lat: 60.1699
+  lng: 24.9384
+  url: wss://purplepag.es
+  status: degraded
+  operator: Hetzner Online GmbH
+  country: FI
+  flag: 🇫🇮
+  city: Helsinki
+  trust_level: unstable
+  software: purplepag.es 0.2.0 (custom)
+  description: Custom Nostr-Software. Andere NIPs (42, 51, 86). Events nicht abrufbar.
+  nip11:
+    name: Nostr's Purple Pages
+    supported_nips:
+    - 1
+    - 9
+    - 11
+    - 42
+    - 45
+    - 51
+    - 70
+    - 77
+    - 86
+    limitations:
+      max_message_length: 131072
+      max_subscriptions: 50
+      max_limit: 500
+      max_event_tags: 2000
+      auth_required: false
+      payment_required: false
+      restricted_writes: false
+  events:
+    stored: true
+    retrievable: false
+    retention: gone
+  connection:
+    latency_ms: 0.2
+    reachable: true
+- id: cache1-primal-net
+  name: Primal Cache
+  lat: 50.5372
+  lng: 12.3725
+  url: wss://cache1.primal.net
+  status: degraded
+  operator: Hetzner Online GmbH
+  country: DE
+  flag: 🇩🇪
+  city: Falkenstein
+  trust_level: unstable
+  software: unbekannt (NIP-11 defekt)
+  description: Reiner Cache – keine saubere NIP-11, Events nicht abrufbar. Name ist
+    Programm.
+  nip11: null
+  events:
+    stored: true
+    retrievable: false
+    retention: gone
+  connection:
+    latency_ms: 0.2
+    reachable: true
+- id: nostr-wine
+  name: nostr.wine
+  lat: 43.6532
+  lng: -79.3832
+  url: wss://nostr.wine
+  status: degraded
+  operator: Cloudflare Inc.
+  country: CA
+  flag: 🇨🇦
+  city: Toronto
+  trust_level: unstable
+  software: unbekannt (NIP-11 verweigert)
+  description: NIP-11 gesperrt, Events gespeichert aber nicht abrufbar. Cloudflare-DDoS-Schutz.
+  nip11: null
+  events:
+    stored: true
+    retrievable: false
+    retention: gone
+  connection:
+    latency_ms: 0.2
+    reachable: true
+- id: relay-orangepill-dev
+  name: Orange Pill Relay
+  lat: 40.4168
+  lng: -3.7038
+  url: wss://relay.orangepill.dev
+  status: offline
+  operator: Unbekannt
+  country: ??
+  flag: ❓
+  city: unbekannt
+  trust_level: unstable
+  software: unbekannt (DNS-Problem)
+  description: Relay erreichbar aber NIP-11-DNS kaputt. Events nicht abrufbar. Vermuteter
+    Standort Madrid (TLD .dev).
+  nip11: null
+  events:
+    stored: true
+    retrievable: false
+    retention: gone
+  connection:
+    latency_ms: 0.2
+    reachable: true
+- id: nostr-relay-1
+  name: Local Relay 1
+  lat: 48.1351
+  lng: 11.582
+  url: ws://nostr-relay-1:8080
+  status: online
+  operator: Self-Hosted
+  country: lokal
+  flag: 🏠
+  city: Docker-Container
+  trust_level: local
+  software: unbekannt (lokal)
+  description: Lokales Relay 1 – volle Kontrolle, keine externen Limitationen.
+  nip11: null
+  events:
+    stored: false
+    retrievable: false
+    retention: null
+  connection:
+    latency_ms: null
+    reachable: true
+- id: nostr-relay-2
+  name: Local Relay 2
+  lat: 48.1351
+  lng: 11.582
+  url: ws://nostr-relay-2:8080
+  status: online
+  operator: Self-Hosted
+  country: lokal
+  flag: 🏠
+  city: Docker-Container
+  trust_level: local
+  software: unbekannt (lokal)
+  description: Lokales Relay 2 – volle Kontrolle, keine externen Limitationen.
+  nip11: null
+  events:
+    stored: false
+    retrievable: false
+    retention: null
+  connection:
+    latency_ms: null
+    reachable: true
+- id: relay-nostr-band
+  name: nostr.band
+  lat: 45.5017
+  lng: -73.5673
+  url: wss://relay.nostr.band
+  status: offline
+  operator: Unbekannt
+  country: ??
+  flag: ❓
+  city: unbekannt
+  trust_level: unreachable
+  software: unbekannt
+  description: Dauerhaft nicht erreichbar. Aus der Konfiguration entfernt.
+  nip11: null
+  events:
+    stored: false
+    retrievable: false
+    retention: null
+  connection:
+    latency_ms: null
+    reachable: false
+- id: eden-nostr-land
+  name: Eden Nostr
+  lat: 51.5074
+  lng: -0.1278
+  url: wss://eden.nostr.land
+  status: paywalled
+  operator: Eden Nostr
+  country: ??
+  flag: 💰
+  city: unbekannt
+  trust_level: paywalled
+  software: unbekannt
+  description: Payment Required – kein Budget vorhanden. Aus Config entfernt.
+  nip11: null
+  events:
+    stored: false
+    retrievable: false
+    retention: null
+  connection:
+    latency_ms: null
+    reachable: false
+- id: atlas-nostr-land
+  name: Atlas Nostr
+  lat: 51.5074
+  lng: -0.1278
+  url: wss://atlas.nostr.land
+  status: paywalled
+  operator: Atlas Nostr
+  country: ??
+  flag: 💰
+  city: unbekannt
+  trust_level: paywalled
+  software: unbekannt
+  description: Payment Required – kein Budget vorhanden. Aus Config entfernt.
+  nip11: null
+  events:
+    stored: false
+    retrievable: false
+    retention: null
+  connection:
+    latency_ms: null
+    reachable: false

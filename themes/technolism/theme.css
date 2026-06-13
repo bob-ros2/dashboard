@@ -1,0 +1,12 @@
+.panel.focused {
+  border-color: var(--theme-accent) !important;
+  box-shadow: 4px 4px 0px var(--theme-accent);
+}
+
+/* Fix panel control buttons contrast in Technolism theme */
+.panel-control-btn svg {
+  stroke: var(--text-color) !important;
+}
+.panel-control-btn:hover svg {
+  stroke: #ffffff !important;
+}

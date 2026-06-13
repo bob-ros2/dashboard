@@ -1,0 +1,11 @@
+name: Neumorphism
+description: Soft tactile UI with recessed/extruded depth
+variables:
+  theme-bg: '#dfdbd3'
+  theme-text: '#1e293b'
+  theme-panel-bg: '#dfdbd3'
+  theme-panel-border: none
+  theme-panel-radius: 4px
+  theme-panel-shadow: '9px 9px 16px #c6c4bd, -9px -9px 16px #ffffff'
+  theme-accent: '#c2410c'
+  theme-font: '''Outfit'', sans-serif'

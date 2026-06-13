@@ -1,0 +1,11 @@
+name: Technolism
+description: Raw operator terminal interface
+variables:
+  theme-bg: '#0d0e11'
+  theme-text: '#e1e3e6'
+  theme-panel-bg: '#15171c'
+  theme-panel-border: '2px solid #e1e3e6'
+  theme-panel-radius: 0px
+  theme-panel-shadow: '4px 4px 0px #e1e3e6'
+  theme-accent: '#00ff66'
+  theme-font: '''Courier New'', Courier, monospace'

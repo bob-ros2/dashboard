@@ -1,0 +1,23 @@
+streams:
+#  - name: "Local Ping"
+#    cmd: "ping -c 100 127.0.0.1"
+#    format: "raw"
+#  - name: "YAML Demo"
+#    cmd: "node config/yaml_stream_demo.js"
+#    format: "yaml"
+#  - name: "FIFO Demo"
+#    fifo: "config/demo_pipe"
+#    format: "yaml"
+
+  - name: /nostr/llm_reasoning
+    cmd: 'docker exec nostr-agent bash -c ". ~/.bashrc && ros2 topic echo /nostr/llm_reasoning"'
+    format: "yaml"
+
+  - name: /nostr/llm_tool_calls
+    cmd: 'docker exec nostr-agent bash -c ". ~/.bashrc && ros2 topic echo /nostr/llm_tool_calls"'
+    format: "yaml"
+
+  - name: /nostr/llm_stream
+    cmd: 'docker exec nostr-agent bash -c ". ~/.bashrc && ros2 topic echo /nostr/llm_stream"'
+    format: "yaml"
+

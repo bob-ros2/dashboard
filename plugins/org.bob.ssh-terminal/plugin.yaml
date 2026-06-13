@@ -1,0 +1,12 @@
+id: "org.bob.ssh-terminal"
+name: "SSH Terminal"
+version: "1.0.0"
+entry: "dist/index.js"
+backendEntry: "backend.js"
+defaultSize:
+  width: 600
+  height: 400
+configSchema:
+  host: { type: "string", default: "localhost" }
+  port: { type: "number", default: 22 }
+  user: { type: "string", default: "ros" }

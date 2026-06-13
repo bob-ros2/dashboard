@@ -1,0 +1,10 @@
+id: "org.bob.markdown-stream"
+name: "Markdown Stream"
+version: "1.0.0"
+entry: "dist/index.js"
+backendEntry: "backend.js"
+defaultSize:
+  width: 500
+  height: 500
+configSchema:
+  streamName: { type: "string", default: "" }
